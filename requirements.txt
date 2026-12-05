@@ -10,6 +10,8 @@ black==26.10.1
     # via -r requirements.in
 cachetools==8.0.5
     # via tox
+cfgv==3.5.0
+    # via pre-commit
 click==8.5.1
     # via black
 colorama==0.4.6
@@ -23,6 +25,8 @@ filelock==4.3.3
     #   python-discovery
     #   tox
     #   virtualenv
+identify==2.6.20
+    # via pre-commit
 iniconfig==2.3.1
     # via pytest
 markdown-it-py==4.3.0
@@ -31,6 +35,8 @@ mdurl==0.1.2
     # via markdown-it-py
 mypy-extensions==1.2.0
     # via black
+nodeenv==1.12.0
+    # via pre-commit
 packaging==26.4
     # via
     #   black
@@ -50,6 +56,8 @@ pluggy==1.7.0
     #   pytest
     #   pytest-cov
     #   tox
+pre-commit==4.7.0
+    # via -r requirements.in
 pygments==2.21.0
     # via
     #   pytest
@@ -69,7 +77,9 @@ python-discovery==1.9.10
 pytokens==0.4.1
     # via black
 pyyaml==6.0.4
-    # via bandit
+    # via
+    #   bandit
+    #   pre-commit
 rich==15.0.0
     # via bandit
 stevedore==5.10.0
@@ -79,4 +89,6 @@ tomli-w==1.2.0
 tox==4.67.21
     # via -r requirements.in
 virtualenv==21.16.0
-    # via tox
+    # via
+    #   pre-commit
+    #   tox

@@ -3,3 +3,4 @@ pytest-cov
 black
 tox
 bandit
+pre-commit
